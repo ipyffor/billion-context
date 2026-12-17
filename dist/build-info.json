@@ -1,0 +1,9 @@
+{
+  "commit": "f12bfc8a",
+  "channel": "dev",
+  "builtAt": "2026-12-17T03:29:32.475Z",
+  "source": {
+    "kind": "git",
+    "ref": "2026-12-17_dsh-tui-preset-patch"
+  }
+}
